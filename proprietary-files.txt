@@ -1,0 +1,207 @@
+# Blobs for the H982 (bootleg SM-W2019, MSM8917 QRD SKU5).
+#
+# Each section header ends with "- from <origin>"; prepare-blob-source.sh uses it to
+# find the files:
+#   BSP     the LA.UM.8.6.2.r1-06600-89xx.0 (Android 10) BSP build in /8953-BSP,
+#           out/target/product/msm8937_64; camera libs rebuilt from RE-d source
+#   Mi8937  Mi-Thorium vendor/xiaomi/Mi8937 (LA.UM.9.6.3.r1-06200-89xx.0), used where
+#           Mi-Thorium has a newer copy of the same component
+#   stock   the stock H982 firmware (6.0.1 MMB29M)
+
+# ACDB (QRD SKU5, picked by init.acdbdata.sh from the sound card name) - from BSP
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_Bluetooth_cal.acdb
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_General_cal.acdb
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_Global_cal.acdb
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_Handset_cal.acdb
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_Hdmi_cal.acdb
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_Headset_cal.acdb
+vendor/etc/acdbdata/QRD/msm8917-sku5-snd-card/QRD_SKU5_Speaker_cal.acdb
+
+# Camera (mm-camera2 in the provider process via the MCT shim layer, 32-bit only) - from BSP
+vendor/lib/hw/camera.msm8937.so
+vendor/lib/libhal_dbg.so
+vendor/lib/libjpegdhw.so
+vendor/lib/libjpegdmahw.so
+vendor/lib/libjpegehw.so
+vendor/lib/libmmcamera_interface.so
+vendor/lib/libmmjpeg.so
+vendor/lib/libmmjpeg_interface.so
+vendor/lib/libmmlib2d_interface.so
+vendor/lib/libmmqjpeg_codec.so
+vendor/lib/libmmqjpegdma.so
+vendor/lib/libqomx_core.so
+vendor/lib/libqomx_jpegdec.so
+vendor/lib/libqomx_jpegenc.so
+vendor/lib/libqomx_jpegenc_pipe.so
+
+# Camera (sensor modules: ov13853_q13853a back, gc5024 and gc0310 front) - from BSP
+vendor/lib/libactuator_bu64291gwz.so
+vendor/lib/libactuator_dw9714_q13853a.so
+vendor/lib/libchromatix_ov13853_q13853a_common.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_hfr_120.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_hfr_60.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_hfr_90.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_liveshot.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_preview.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_snapshot.so
+vendor/lib/libchromatix_ov13853_q13853a_cpp_video.so
+vendor/lib/libchromatix_ov13853_q13853a_default_preview_bu64291gwz.so
+vendor/lib/libchromatix_ov13853_q13853a_default_video.so
+vendor/lib/libchromatix_ov13853_q13853a_default_video_bu64291gwz.so
+vendor/lib/libchromatix_ov13853_q13853a_hfr_120.so
+vendor/lib/libchromatix_ov13853_q13853a_hfr_120_bu64291gwz.so
+vendor/lib/libchromatix_ov13853_q13853a_hfr_60.so
+vendor/lib/libchromatix_ov13853_q13853a_hfr_60_bu64291gwz.so
+vendor/lib/libchromatix_ov13853_q13853a_hfr_90.so
+vendor/lib/libchromatix_ov13853_q13853a_hfr_90_bu64291gwz.so
+vendor/lib/libchromatix_ov13853_q13853a_liveshot.so
+vendor/lib/libchromatix_ov13853_q13853a_postproc.so
+vendor/lib/libchromatix_ov13853_q13853a_preview.so
+vendor/lib/libchromatix_ov13853_q13853a_snapshot.so
+vendor/lib/libchromatix_ov13853_q13853a_zsl_preview_bu64291gwz.so
+vendor/lib/libchromatix_ov13853_q13853a_zsl_video_bu64291gwz.so
+vendor/lib/libchromatix_ov5670_f5670bq_a3_default_preview.so
+vendor/lib/libchromatix_ov5670_f5670bq_a3_default_video.so
+vendor/lib/libchromatix_ov5670_f5670bq_a3_hfr_120.so
+vendor/lib/libchromatix_ov5670_f5670bq_a3_hfr_60.so
+vendor/lib/libchromatix_ov5670_f5670bq_a3_hfr_90.so
+vendor/lib/libchromatix_ov5670_f5670bq_common.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_ds_chromatix.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_hfr_120.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_hfr_60.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_hfr_90.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_liveshot.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_preview.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_snapshot.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_us_chromatix.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_video.so
+vendor/lib/libchromatix_ov5670_f5670bq_cpp_video_full.so
+vendor/lib/libchromatix_ov5670_f5670bq_default_video.so
+vendor/lib/libchromatix_ov5670_f5670bq_hfr_120.so
+vendor/lib/libchromatix_ov5670_f5670bq_hfr_60.so
+vendor/lib/libchromatix_ov5670_f5670bq_hfr_90.so
+vendor/lib/libchromatix_ov5670_f5670bq_liveshot.so
+vendor/lib/libchromatix_ov5670_f5670bq_postproc.so
+vendor/lib/libchromatix_ov5670_f5670bq_preview.so
+vendor/lib/libchromatix_ov5670_f5670bq_snapshot.so
+vendor/lib/libchromatix_ov5670_f5670bq_video_full.so
+vendor/lib/libchromatix_ov5670_f5670bq_zsl_preview.so
+vendor/lib/libchromatix_ov5670_f5670bq_zsl_video.so
+vendor/lib/libflash_pmic.so
+vendor/lib/libmmcamera_gc0310.so
+vendor/lib/libmmcamera_gc5024.so
+vendor/lib/libmmcamera_ov13853_q13853a.so
+vendor/lib/libmmcamera_qtech_q13853a_eeprom.so
+
+# Camera (core) - from BSP
+vendor/lib/libmmcamera2_c2d_module.so
+vendor/lib/libmmcamera2_cpp_module.so
+vendor/lib/libmmcamera2_frame_algorithm.so
+vendor/lib/libmmcamera2_iface_modules.so
+vendor/lib/libmmcamera2_imglib_modules.so
+vendor/lib/libmmcamera2_is.so
+vendor/lib/libmmcamera2_isp_modules.so
+vendor/lib/libmmcamera2_mct.so
+vendor/lib/libmmcamera2_mct_shimlayer.so
+vendor/lib/libmmcamera2_pp_buf_mgr.so
+vendor/lib/libmmcamera2_pproc_modules.so
+vendor/lib/libmmcamera2_q3a_core.so
+vendor/lib/libmmcamera2_sensor_modules.so
+vendor/lib/libmmcamera2_stats_algorithm.so
+vendor/lib/libmmcamera2_stats_lib.so
+vendor/lib/libmmcamera2_stats_modules.so
+vendor/lib/libmmcamera_dbg.so
+vendor/lib/libmmcamera_dummyalgo.so
+vendor/lib/libmmcamera_eeprom_util.so
+vendor/lib/libmmcamera_eztune_module.so
+vendor/lib/libmmcamera_facedetection_lib.so
+vendor/lib/libmmcamera_faceproc.so
+vendor/lib/libmmcamera_faceproc2.so
+vendor/lib/libmmcamera_hdr_gb_lib.so
+vendor/lib/libmmcamera_imglib.so
+vendor/lib/libmmcamera_isp_abf40.so
+vendor/lib/libmmcamera_isp_bcc40.so
+vendor/lib/libmmcamera_isp_be_stats44.so
+vendor/lib/libmmcamera_isp_bf_stats47.so
+vendor/lib/libmmcamera_isp_bg_stats44.so
+vendor/lib/libmmcamera_isp_bhist_stats44.so
+vendor/lib/libmmcamera_isp_bpc40.so
+vendor/lib/libmmcamera_isp_chroma_enhan40.so
+vendor/lib/libmmcamera_isp_chroma_suppress40.so
+vendor/lib/libmmcamera_isp_clamp_encoder40.so
+vendor/lib/libmmcamera_isp_clamp_video40.so
+vendor/lib/libmmcamera_isp_clamp_viewfinder40.so
+vendor/lib/libmmcamera_isp_color_correct40.so
+vendor/lib/libmmcamera_isp_color_xform_encoder40.so
+vendor/lib/libmmcamera_isp_color_xform_viewfinder40.so
+vendor/lib/libmmcamera_isp_cs_stats44.so
+vendor/lib/libmmcamera_isp_demosaic40.so
+vendor/lib/libmmcamera_isp_demux40.so
+vendor/lib/libmmcamera_isp_fovcrop_encoder40.so
+vendor/lib/libmmcamera_isp_fovcrop_viewfinder40.so
+vendor/lib/libmmcamera_isp_gamma40.so
+vendor/lib/libmmcamera_isp_ihist_stats44.so
+vendor/lib/libmmcamera_isp_linearization40.so
+vendor/lib/libmmcamera_isp_ltm44.so
+vendor/lib/libmmcamera_isp_luma_adaptation40.so
+vendor/lib/libmmcamera_isp_mce40.so
+vendor/lib/libmmcamera_isp_mesh_rolloff40.so
+vendor/lib/libmmcamera_isp_rs_stats44.so
+vendor/lib/libmmcamera_isp_scaler_encoder44.so
+vendor/lib/libmmcamera_isp_scaler_viewfinder44.so
+vendor/lib/libmmcamera_isp_sce40.so
+vendor/lib/libmmcamera_isp_sub_module.so
+vendor/lib/libmmcamera_isp_template.so
+vendor/lib/libmmcamera_isp_wb40.so
+vendor/lib/libmmcamera_paaf_lib.so
+vendor/lib/libmmcamera_pdaf.so
+vendor/lib/libmmcamera_pdafcamif.so
+vendor/lib/libmmcamera_ppbase_module.so
+vendor/lib/libmmcamera_ppeiscore.so;DISABLE_DEPS
+vendor/lib/libmmcamera_stillmore_lib.so
+vendor/lib/libmmcamera_sw2d_lib.so
+vendor/lib/libmmcamera_thread_services.so
+vendor/lib/libmmcamera_tintless_algo.so
+vendor/lib/libmmcamera_tintless_bg_pca_algo.so
+vendor/lib/libseemore.so
+
+# Camera configs - from BSP
+vendor/etc/camera/camera_config.xml
+vendor/etc/camera/ov13853_q13853a_chromatix.xml
+vendor/etc/camera/ov5670_f5670bq_chromatix.xml
+
+# Firmware (GPU) - from Mi8937
+vendor/firmware/a300_pfp.fw
+vendor/firmware/a300_pm4.fw
+
+# Fingerprint (ChipSailing REE stack under fingerprint.chipsailing) - from stock
+system/lib64/libCSAlgDll.so:vendor/lib64/libCSAlgDll.so;DISABLE_DEPS
+system/lib64/libfp_hal.so:vendor/lib64/libfp_hal.so;DISABLE_DEPS
+
+# Gatekeeper - from Mi8937
+vendor/lib64/hw/gatekeeper.msm8937.so;DISABLE_DEPS
+
+# Keystore - from Mi8937
+vendor/lib64/hw/keystore.msm8937.so;DISABLE_DEPS
+
+# Perf configs - from Mi8937
+vendor/etc/perf/commonresourceconfigs.xml
+vendor/etc/perf/commonsysnodesconfigs.xml
+vendor/etc/perf/perfboostsconfig.xml
+vendor/etc/perf/perfconfigstore.xml
+vendor/etc/perf/perf-profile0.conf
+vendor/etc/perf/perf-profile1.conf
+vendor/etc/perf/targetconfig.xml
+vendor/etc/perf/targetresourceconfigs.xml
+
+# RIL (Data) - Netmgrd - from Mi8937
+vendor/etc/overlayfs/common/data/netmgr_config.xml:vendor/etc/data/netmgr_config.xml
+
+# Sensors - from Mi8937
+vendor/bin/sensors.qti;DISABLE_DEPS
+vendor/lib/libsensor1.so;DISABLE_DEPS
+vendor/lib64/libsensor1.so;DISABLE_DEPS
+
+# Sensors (SSC) - from BSP
+vendor/lib64/libsensor_reg.so
+vendor/lib64/sensors.ssc.so

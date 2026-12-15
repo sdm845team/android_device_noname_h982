@@ -1,0 +1,8 @@
+<manifest version="2.0" type="device">
+    <!-- qcrild registers this; android.hardware.radio.config@1.1-service.wrapper wraps it -->
+    <hal format="hidl">
+        <name>lineage.hardware.radio.config</name>
+        <transport>hwbinder</transport>
+        <fqname>@1.0::IRadioConfig/default</fqname>
+    </hal>
+</manifest>

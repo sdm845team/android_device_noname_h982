@@ -1,0 +1,2 @@
+# libfp_hal.so config (ro.vendor.csf.*)
+vendor_internal_prop(vendor_chipsailing_fp_prop)

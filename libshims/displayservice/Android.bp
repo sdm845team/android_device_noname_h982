@@ -1,0 +1,23 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stands in for android.frameworks.displayservice@1.0 (gone in LineageOS 24)
+// for the BSP-built camera.msm8937.so. extract-files.py points the HAL's
+// DT_NEEDED here.
+cc_library_shared {
+    name: "libshim_displayservice",
+    vendor: true,
+    // The camera stack is 32-bit only.
+    compile_multilib: "32",
+    srcs: ["displayservice.cpp"],
+    shared_libs: [
+        "libhidlbase",
+        "libutils",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

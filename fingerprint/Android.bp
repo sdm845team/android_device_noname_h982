@@ -1,0 +1,26 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Legacy fingerprint HAL module over the stock ChipSailing libfp_hal.so (REE, no TEE).
+// Loaded by android.hardware.biometrics.fingerprint-service.lineage with
+// ro.hardware.fingerprint=chipsailing. libfp_hal.so and libCSAlgDll.so come
+// from the stock firmware (vendor/noname/h982).
+cc_library_shared {
+    name: "fingerprint.chipsailing",
+    relative_install_path: "hw",
+    vendor: true,
+    // libfp_hal.so exists only as 64-bit.
+    compile_multilib: "64",
+    srcs: ["fingerprint_chipsailing.c"],
+    header_libs: ["libhardware_headers"],
+    shared_libs: [
+        "libdl",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+on boot
+    # ChipSailing fingerprint sensor (chips_fp driver), used by fingerprint.chipsailing
+    chown system system /dev/cs_spi
+    chmod 0660 /dev/cs_spi
+

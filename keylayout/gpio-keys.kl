@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+# gpio-keys on the H982 (bootleg SM-W2019). Volume down is the PMIC resin key (qpnp_pon.kl).
+
+key 115   VOLUME_UP
+key 169   CALL
+# fp_key (KEY_SCREENLOCK); stock maps it to POWER
+key 152   POWER
+# key 251: side key, stock maps it to the vendor-only SIDE_FUNC keycode

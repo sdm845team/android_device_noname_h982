@@ -1,0 +1,8 @@
+# Fingerprint
+/dev/cs_spi                                                     u:object_r:cs_fp_device:s0
+
+# Partitions
+/dev/block/platform/soc/7824900\.sdhci/by-name/cache            u:object_r:cache_block_device:s0
+/dev/block/platform/soc/7824900\.sdhci/by-name/oem              u:object_r:metadata_block_device:s0
+/dev/block/platform/soc/7824900\.sdhci/by-name/super_ud         u:object_r:system_block_device:s0
+/dev/block/platform/soc/7824900\.sdhci/by-name/system           u:object_r:system_block_device:s0

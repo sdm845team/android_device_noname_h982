@@ -1,0 +1,52 @@
+# Audio (stock: fluence on speaker and voice call only, no fluence SDK)
+persist.vendor.audio.fluence.speaker=true
+persist.vendor.audio.fluence.voicecall=true
+persist.vendor.audio.fluence.voicecomm=false
+persist.vendor.audio.fluence.voicerec=false
+ro.vendor.audio.sdk.fluencetype=none
+
+# Fingerprint
+# fingerprint.chipsailing over the stock REE libfp_hal.so. No TEE, so the
+# HAT is unsigned: the sensor must not claim to be strong (1 = WEAK).
+ro.hardware.fingerprint=chipsailing
+persist.vendor.fingerprint.sensor_strength=1
+persist.vendor.fingerprint.type=side
+
+# libfp_hal.so config. Stock read persist.cs.fp.*; extract-files.py patches
+# the prefix to ro.vendor.csf. (same length). Values are the stock ones,
+# except save_sample (stock true dumps raw finger images to storage) and
+# android.version (left unset: 7 makes cancel/remove send extra ERROR_CANCELED).
+ro.vendor.csf.chips=1175
+ro.vendor.csf.cover=0
+ro.vendor.csf.scan_bit=16
+ro.vendor.csf.mtp_data=false
+ro.vendor.csf.aliyunos=false
+ro.vendor.csf.fb_notify_signal=true
+ro.vendor.csf.samespace_enroll=false
+ro.vendor.csf.repeat_enroll=false
+ro.vendor.csf.enroll_count=12
+ro.vendor.csf.key_support=false
+ro.vendor.csf.singleclick=false
+ro.vendor.csf.doubleclick=false
+ro.vendor.csf.longtouch=false
+ro.vendor.csf.navigation=false
+ro.vendor.csf.down_up_click=false
+ro.vendor.csf.doubleclick.time=300
+ro.vendor.csf.longtouch.time=500
+ro.vendor.csf.finger_up_time=80
+ro.vendor.csf.nav.threshold=180
+ro.vendor.csf.nav.angle=0
+ro.vendor.csf.key.singleclick=87
+ro.vendor.csf.key.doubleclick=64
+ro.vendor.csf.key.longtouch=63
+ro.vendor.csf.key.up=65
+ro.vendor.csf.key.down=66
+ro.vendor.csf.key.left=67
+ro.vendor.csf.key.right=68
+ro.vendor.csf.key.down_and_up=189
+ro.vendor.csf.open_error_tag=true
+ro.vendor.csf.save_sample=false
+
+# SoC
+ro.soc.manufacturer=Qualcomm
+ro.soc.model=MSM8917

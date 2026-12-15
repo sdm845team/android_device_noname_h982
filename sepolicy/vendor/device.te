@@ -1,0 +1,5 @@
+# Super block devices (stock system + super_ud)
+typeattribute system_block_device super_block_device_type;
+
+# ChipSailing fingerprint sensor
+type cs_fp_device, dev_type;

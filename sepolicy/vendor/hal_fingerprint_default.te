@@ -1,0 +1,10 @@
+# fingerprint.chipsailing -> libfp_hal.so talks to the sensor through /dev/cs_spi
+# and gets the sensor IRQ as SIGIO (fasync).
+allow hal_fingerprint_default cs_fp_device:chr_file rw_file_perms;
+allow hal_fingerprint_default self:process signal;
+
+# Templates and settings_fingerprint.xml under /data/vendor_de/<user>/fpdata
+allow hal_fingerprint_default fingerprint_vendor_data_file:dir create_dir_perms;
+allow hal_fingerprint_default fingerprint_vendor_data_file:file create_file_perms;
+
+get_prop(hal_fingerprint_default, vendor_chipsailing_fp_prop)

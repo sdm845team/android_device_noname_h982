@@ -1,0 +1,50 @@
+#
+# SPDX-FileCopyrightText: 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+# Replaces the one from vendor/xiaomi/mithorium-common-4.19, which lacks lseek
+
+lseek: 1
+
+mmap: arg2 in ~PROT_EXEC || arg2 in ~PROT_WRITE
+mprotect: arg2 in ~PROT_EXEC || arg2 in ~PROT_WRITE
+munmap: 1
+prctl: 1
+futex: 1
+ioctl: 1
+openat: 1
+read: 1
+close: 1
+fstat: 1
+readlinkat: 1
+newfstatat: 1
+mremap: 1
+pread64: 1
+fstatfs: 1
+rt_sigprocmask: 1
+rt_sigaction: 1
+faccessat: 1
+getuid: 1
+getrandom: 1
+fcntl: 1
+writev: 1
+clone: 1
+exit_group: 1
+sched_getaffinity: 1
+exit: 1
+getpid: 1
+sigaltstack: 1
+getrlimit: 1
+restart_syscall: 1
+sched_getscheduler: 1
+execve: 1
+socket: arg0 == AF_UNIX
+set_tid_address: 1
+rt_sigreturn: 1
+connect: 1
+clock_gettime: 1
+write: 1
+pipe2: 1
+madvise: 1
+gettid: 1
+setpriority: 1
