@@ -1,0 +1,2 @@
+# fsck.f2fs reads the userdata partition and queue attributes
+r_dir_file(fsck, sysfs_mmc_host)

@@ -1,0 +1,26 @@
+# Extcon
+genfscon sysfs /devices/platform/soc/7af6000.i2c/i2c-6/6-0060/extcon                                                         u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,qpnp-smbcharger/extcon                      u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,mdss_wb_panel/extcon                                                          u:object_r:sysfs_extcon:s0
+
+# Leds (lights HAL)
+genfscon sysfs /devices/platform/soc/soc:gpio-leds/leds/button-backlight                                                     u:object_r:sysfs_graphics:s0
+genfscon sysfs /devices/platform/soc/soc:gpio-leds/leds/keyboard-backlight                                                   u:object_r:sysfs_graphics:s0
+
+# Wakeup sources
+genfscon sysfs /devices/platform/soc/1b0c000.qcom,cci/1b0c000.qcom,cci:qcom,camera@1/video4linux/video3/wakeup              u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/7af6000.i2c/i2c-6/6-0060/wakeup                                                         u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/7af7000.spi/spi_master/spi7/spi7.0/wakeup                                               u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/soc:matrix-keypad/wakeup                                                                u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/w2019-flip/wakeup                                                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.qcom,spmi:qcom,pm8937@0:qcom,pm8937_rtc/rtc/rtc0/wakeup                   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.qcom,spmi:qcom,pm8937@0:qcom,pm8937_rtc/wakeup                            u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-00/200f000.qcom,spmi:qcom,pm8937@0:qcom,power-on@800/wakeup                          u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-01/200f000.qcom,spmi:qcom,pm8937@1:anlg-cdc@f000/msm_digital_codec/wakeup            u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-01/200f000.qcom,spmi:qcom,pm8937@1:anlg-cdc@f000/wakeup                              u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,fg/power_supply/bms/wakeup                  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,fg/wakeup                                   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,power-on@800/wakeup                         u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,qpnp-smbcharger/power_supply/battery/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,qpnp-smbcharger/power_supply/usb/wakeup     u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8937@2:qcom,qpnp-smbcharger/wakeup                      u:object_r:sysfs_wakeup:s0

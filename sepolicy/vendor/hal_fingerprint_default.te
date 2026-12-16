@@ -8,3 +8,6 @@ allow hal_fingerprint_default fingerprint_vendor_data_file:dir create_dir_perms;
 allow hal_fingerprint_default fingerprint_vendor_data_file:file create_file_perms;
 
 get_prop(hal_fingerprint_default, vendor_chipsailing_fp_prop)
+
+# libfp_hal.so checks the charger state (/sys/class/power_supply/usb)
+r_dir_file(hal_fingerprint_default, sysfs_usb_supply)

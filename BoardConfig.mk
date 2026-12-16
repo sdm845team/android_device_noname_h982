@@ -30,8 +30,6 @@ BOARD_EROFS_PCLUSTER_SIZE := 262144
 # Kernel
 BOARD_KERNEL_CMDLINE += androidboot.boot_devices=soc/7824900.sdhci
 BOARD_KERNEL_CMDLINE += cgroup.memory=nokmem,nosocket
-# TODO: bring-up only, drop once the sepolicy is in shape
-BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 BOARD_RAMDISK_USE_XZ := true
 
 # Board code lives in the kernel tree under module/bootleg-w2019 and

@@ -1,0 +1,2 @@
+# ro.vendor.csf.* from vendor build.prop
+set_prop(vendor_init, vendor_chipsailing_fp_prop)

@@ -1,0 +1,8 @@
+# Format /cache (stock cache partition)
+allow e2fs cache_block_device:blk_file rw_file_perms;
+allowxperm e2fs cache_block_device:blk_file ioctl {
+  BLKSECDISCARD BLKDISCARD BLKPBSZGET BLKDISCARDZEROES BLKROGET
+};
+
+# make_f2fs/mke2fs read the eMMC queue attributes
+r_dir_file(e2fs, sysfs_mmc_host)
