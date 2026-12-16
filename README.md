@@ -6,8 +6,8 @@ The kernel side keeps its `bootleg-w2019` names (`MACH_BOOTLEG_W2019`, `vendor/b
 For hardware notes, see `/8953-BSP/1_LOS/CONTEXT.md`.
 
 Status (2026-12-15): boots. Working: both screens and the flip, touch, keys, audio, mic, calls, VoLTE, SMS, LTE, both SIM
-slots (no hot swap), camera, fingerprint. SELinux is permissive, data is not encrypted and `WITH_ADB_INSECURE` is set for
-bring-up.
+slots (no hot swap), camera, fingerprint. SELinux enforcing and FBE + metadata encryption are enabled since 2026-12-16
+(verified on the device: camera, fingerprint, sensors, Wi-Fi, BT, audio; calls not retested).
 Build with `OUT_DIR=out-bootleg`; plain `out/` belongs to lykanlte.
 
 ## Source tree setup
@@ -75,7 +75,9 @@ build-tools,clang,jdk}` symlinked, and `device/noname/h982` plus `vendor/noname`
 - fastbootd needs `androidboot.verifiedbootstate=orange`, or it refuses to flash ("locked devices"). The patched lk1st
   passes it; the w2019-handoff release build does not.
 - `/metadata` is the stock `oem` partition (fstab `formattable`). `/cache` is the stock `cache` partition.
-- Userdata has no encryption flags yet.
+- Userdata: FBE v2 + metadata encryption (as Mi8937 on 4.19). The CQHCI here does not set `CQHCI_CAP_CS`, so the
+  sdcc1 ICE is not used and `inlinecrypt` runs on `BLK_INLINE_ENCRYPTION_FALLBACK` (software AES). Moving from an
+  unencrypted build needs a userdata + metadata format.
 
 ## Open items
 - Camera: the HAL is a BSP blob plus the shim. The follow-up is to build the BSP `hardware/qcom/camera` source as a

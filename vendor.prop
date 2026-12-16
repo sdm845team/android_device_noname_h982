@@ -5,6 +5,12 @@ persist.vendor.audio.fluence.voicecomm=false
 persist.vendor.audio.fluence.voicerec=false
 ro.vendor.audio.sdk.fluencetype=none
 
+# Encryption (shipped with M: the dm-default-key options format must be set explicitly)
+ro.crypto.dm_default_key.options_format.version=2
+ro.crypto.volume.metadata.method=dm-default-key
+ro.crypto.volume.filenames_mode=aes-256-cts
+ro.crypto.volume.options=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized
+
 # Fingerprint
 # fingerprint.chipsailing over the stock REE libfp_hal.so. No TEE, so the
 # HAT is unsigned: the sensor must not claim to be strong (1 = WEAK).
